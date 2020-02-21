@@ -1,0 +1,1 @@
+ideas page pics, things n stuff
